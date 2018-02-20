@@ -1,0 +1,1 @@
+Currently, we've added basic IO for our simulate file, as well as checking that the users are giving us proper inputs. We're currently coping the inputs to our output file.
