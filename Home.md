@@ -1,0 +1,2 @@
+Welcome to the CS362-HW6 wiki!
+The fact that we have the power to create a wikipedia page for this is scary and intimidating. We'll probably try to update this with current progress and algorithmic strategies for our hodge-podge code.
