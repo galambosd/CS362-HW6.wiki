@@ -1,1 +1,1 @@
-Currently, we've added basic IO for our simulate file, as well as checking that the users are giving us proper inputs. We're currently coping the inputs to our output file.
+Our simulator now pretty much works, but doesn't allow reads to start closer than the readLength to the end of the DNA string.
