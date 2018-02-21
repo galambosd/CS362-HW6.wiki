@@ -1,0 +1,1 @@
+Assemble takes in a file, in this case reads.txt, and outputs a DOT file with a DeBruijn graph. Soon it should output the best estimated initial string.
