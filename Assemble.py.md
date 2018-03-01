@@ -1,1 +1,1 @@
-Assemble takes in a file, in this case reads.txt, and outputs a DOT file with a DeBruijn graph. Soon it should output the best estimated initial string.
+Assemble takes in a file, in this case reads.txt, and outputs contigs.txt with the greediest string match for the given reads. Creates a De Bruijn graph along the way.
